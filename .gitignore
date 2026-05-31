@@ -1,0 +1,23 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+
+# EF Migrations (manter a pasta, ignorar só binários)
+!api/src/Kawa.Infrastructure/Migrations/
+
+# Node
+app/node_modules/
+app/dist/
+app/.env
+app/.env.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets
+appsettings.Production.json
